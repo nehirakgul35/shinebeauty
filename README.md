@@ -1,5 +1,9 @@
 # 💅 Shine Beauty | Güzellik Merkezi
 
+🔗 **Canlı demo:** https://nehirakgl3553-afk.github.io/shinebeauty/
+
+🎨 **Figma wireframe (masaüstü + mobil):** [Figma tasarımını görüntüle](https://www.figma.com/design/3eEsV8nHWwJi7YrEg08Pni/Shine-Beauty-Wireframe?node-id=0-1&t=Tk5nyFrPMiCBWhE8-1)
+
 HTML, CSS, JavaScript ve PHP ile hazırlanmış tek sayfalık güzellik merkezi web sitesi.
 
 > Bu site eğitim amaçlı hazırlanmış bir ödev projesidir. Yorumlar, ekip bilgileri, fiyatlar ve iletişim bilgileri örnektir; gerçek bir işletmeyi temsil etmez.
