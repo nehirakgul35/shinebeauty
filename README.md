@@ -45,3 +45,17 @@ HTML5 · CSS3 · JavaScript · PHP · Apache (XAMPP)
 3. Tarayıcıda `http://localhost/shinebeauty/index.html` adresini açın.
 4. Randevu formunu doldurun; kayıtlar `randevular.txt` dosyasında tutulur (otomatik oluşur).
 
+5. ## 📸 Ekran Görüntüleri
+
+### Anasayfa
+![Anasayfa](goruntuler/anasayfa.png)
+
+### Hizmetler
+![Hizmetler](goruntuler/hizmet.png)
+
+### Randevu formu
+![Randevu formu](goruntuler/randevu-formu.png)
+
+### Mobil görünüm
+![Mobil görünüm](goruntuler/mobil.png)
+
