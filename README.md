@@ -1,6 +1,6 @@
 # 💅 Shine Beauty | Güzellik Merkezi
 
-🔗 **Canlı demo:** https://nehirakgl3553-afk.github.io/shinebeauty/
+🔗 **Canlı demo:** https://nehirakgul35.github.io/shinebeauty/
 
 🎨 **Figma wireframe (masaüstü + mobil):** [Figma tasarımını görüntüle](https://www.figma.com/design/3eEsV8nHWwJi7YrEg08Pni/Shine-Beauty-Wireframe?node-id=0-1&t=Tk5nyFrPMiCBWhE8-1)
 
