@@ -63,15 +63,13 @@ Figma · Semantik HTML5 · CSS3 (Flexbox, Grid, Media Queries) · JavaScript (DO
 
 ## 📁 Dosya yapısı
 
-shinebeauty/
-├── index.html    → Ana sayfa
-├── style.css     → Tasarım
-├── script.js     → JavaScript (etkileşimler, form doğrulama)
-├── islem.php     → Randevu formunu işleyen PHP
-├── .htaccess     → Kayıt dosyasını koruma
-├── images/       → Görseller
-└── goruntuler/   → README ekran görüntüleri
-
+- `index.html` → Ana sayfa
+- `style.css` → Tasarım
+- `script.js` → JavaScript (etkileşimler, form doğrulama)
+- `islem.php` → Randevu formunu işleyen PHP
+- `.htaccess` → Kayıt dosyasını koruma
+- `images/` → Görseller
+- `goruntuler/` → README ekran görüntüleri
 
 ## 📸 Ekran Görüntüleri
 
