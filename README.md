@@ -6,6 +6,7 @@ HTML, CSS, JavaScript ve PHP ile hazırlanmış tek sayfalık güzellik merkezi 
 
 🔗 **Canlı demo:** https://nehirakgul35.github.io/shinebeauty/
 (Not: GitHub Pages PHP çalıştırmaz, bu yüzden canlı demoda randevu formu gönderilemez. PHP kısmı için aşağıdaki "Nasıl çalıştırılır" bölümüne bakın.)
+🔗 **PHP'li canlı site (form çalışır):** https://shinebeauty.rf.gd
 
 🎨 **Figma wireframe (masaüstü + mobil):** [Figma tasarımını görüntüle](https://www.figma.com/design/3eEsV8nHWwJi7YrEg08Pni/Shine-Beauty-Wireframe)
 
